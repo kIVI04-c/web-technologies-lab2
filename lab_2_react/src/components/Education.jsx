@@ -1,12 +1,16 @@
 function Education() {
   return (
-    <section>
-      <h2>Освіта</h2>
-      <p><strong>Бакалаврат</strong> — Комп'ютерні науки / Програмна інженерія (2022 – 2026)</p>
-      <p>Вивчення об'єктно-орієнтованого програмування, баз даних, алгоритмів та мережевих технологій.</p>
+    <section className="bg-white rounded-2xl p-6 shadow-md border border-slate-100">
+      <h2 className="text-2xl font-bold text-slate-800 mb-4 pb-2 border-b border-slate-100">
+        🎓 Освіта
+      </h2>
+      <div className="p-4 bg-slate-50 rounded-xl border border-slate-100">
+        <h3 className="font-bold text-slate-900">Бакалаврат з комп'ютерних наук</h3>
+        <p className="text-sm text-slate-600 mt-1">Вивчення архітектури ПЗ, системного аналізу, баз даних та алгоритмів.</p>
+        <p className="text-xs font-semibold text-slate-400 mt-3">2022 – 2026 рр.</p>
+      </div>
     </section>
   );
 }
 
 export default Education;
-    

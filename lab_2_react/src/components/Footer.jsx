@@ -1,9 +1,7 @@
 function Footer() {
   return (
-    <footer>
-      <hr />
-      <p>Профіль GitHub: <a href="https://github.com/kIVI04-c/web-technologies-lab2" target="_blank" rel="noopener noreferrer">github.com</a></p>
-      <p><small>&copy; 2026 Ілля Іванів. Всі права захищено.</small></p>
+    <footer className="mt-12 text-center text-sm text-slate-400 py-6 border-t border-slate-200">
+      <p>&copy; 2026 Ілля Іванів. Побудовано за допомогою React та Tailwind CSS v4.</p>
     </footer>
   );
 }
