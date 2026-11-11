@@ -8,22 +8,22 @@ function Header() {
           ● Відкритий до пропозицій
         </span>
       </div>
-      <div className="flex flex-col gap-2 bg-white/10 backdrop-blur-sm p-4 rounded-xl border border-white/10 w-full md:w-auto">
-        <a 
-          href="mailto:example@gmail.com" 
-          className="text-sm font-medium hover:text-blue-200 transition-colors flex items-center gap-2"
-        >
-          ✉ example@gmail.com
-        </a>
-        <a 
-          href="https://github.com" 
-          target="_blank" 
-          rel="noopener noreferrer" 
-          className="text-sm font-medium hover:text-blue-200 transition-colors flex items-center gap-2"
-        >
-          ⚡ GitHub Профіль
-        </a>
-      </div>
+<div className="flex flex-col gap-2 bg-white/10 backdrop-blur-sm p-4 rounded-xl border border-white/10 w-full md:w-auto">
+  <a 
+    href="mailto:illia.ivaniv.kb.2025@lpnu.ua" 
+    className="text-sm font-medium hover:text-blue-200 transition-colors flex items-center gap-2"
+  >
+    ✉ illia.ivaniv.kb.2025@lpnu.ua
+  </a>
+  <a 
+    href="https://github.com/kIVI04-c/web-technologies-lab2" 
+    target="_blank" 
+    rel="noopener noreferrer" 
+    className="text-sm font-medium hover:text-blue-200 transition-colors flex items-center gap-2"
+  >
+    ⚡ github.com/kIVI04-c
+  </a>
+</div>
     </header>
   );
 }
