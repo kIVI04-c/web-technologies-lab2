@@ -3,65 +3,87 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Резюме - Веброзробник</title>
+    <title>Резюме - Ілля Іванів</title>
+
+    <!-- 1. Зовнішній спосіб (External CSS) - основні стилі -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- 2. Внутрішній спосіб (Internal CSS) -->
+    <style>
+        .status-badge {
+            display: inline-block;
+            background-color: #e0f2fe;
+            color: #0369a1;
+            font-size: 0.875rem;
+            font-weight: 600;
+            padding: 4px 12px;
+            border-radius: 9999px;
+            margin-top: 8px;
+            border: 1px solid #bae6fd;
+        }
+    </style>
 </head>
 <body>
-    <header>
-        <h1>Ілля Іванів</h1>
-        <p>Позиція: <strong>Junior Software / Web Developer</strong></p>
-        <p>Контакти: <a href="mailto:ivaniv.illia.kb2025@lpnu.ua">ivaniv.illia.kb2025@lpnu.ua</a> | Телефон: +380 (67) 290-01-12</p>
-    </header>
+    <div class="page-wrapper">
+        <!-- 3. Вбудований спосіб (Inline CSS): рамка задана інлайном -->
+        <header id="main-header" style="border-bottom: 3px solid #2563eb;">
+            <div class="header-content">
+                <h1>Ілля Іванів</h1>
+                <p class="subtitle">Junior Software / Web Developer</p>
+                <span class="status-badge">Відкритий до пропозицій</span>
+            </div>
+            <div class="header-contacts">
+                <a href="mailto:illia.ivaniv.kb.2025@lpnu.ua" class="contact-link" data-type="email">illia.ivaniv.kb.2025@lpnu.ua</a>
+                <a href="https://github.com/kIVI04-c/web-technologies-lab2" target="_blank" rel="noopener noreferrer" class="contact-link" data-type="social">GitHub Профіль</a>
+             </div>
+        </header>
 
-    <main>
-        <section>
-            <h2>Про мене</h2>
-            <p>
-                Початківець у галузі веброзробки та програмування. Зацікавлений у створенні надійних 
-                вебзастосунків, вивченні клієнтських і серверних технологій, алгоритмів та архітектури систем.
-            </p>
-        </section>
+        <!-- Макет сторінки на CSS Grid -->
+        <main class="main-grid">
+            <section class="card about-section">
+                <h2>Про мене</h2>
+                <p>
+                    Студент та початківець у галузі розробки програмного забезпечення. 
+                    Опановую клієнтські технології (HTML5, CSS3, JavaScript, React) та проєктування логіки додатків.
+                </p>
+            </section>
 
-        <section>
-            <h2>Технічні навички</h2>
-            <ul>
-                <li><strong>Мови програмування:</strong> C#, JavaScript (ES6+), HTML5, CSS3</li>
-                <li><strong>Технології та бібліотеки:</strong> React, Git, REST API</li>
-                <li><strong>Інструменти розробки:</strong> VS Code, Chrome/Firefox DevTools, npm</li>
-            </ul>
-        </section>
-
-        <section>
-            <h2>Досвід роботи / Проєкти</h2>
-            <article>
-                <h3>Розробка алгоритмічних та розрахункових модулів</h3>
-                <p><em>Навчальні та персональні проєкти (2025 – 2026)</em></p>
-                <ul>
-                    <li>Створення структурованого коду мовою C# для математичних розрахунків і табуляції даних.</li>
-                    <li>Робота з базовими мережевими протоколами та дослідження клієнт-серверної взаємодії.</li>
+            <section class="card skills-section">
+                <h2>Технічні навички</h2>
+                <ul class="skills-list">
+                    <li class="skill-item">C# / .NET</li>
+                    <li class="skill-item">JavaScript (ES6+)</li>
+                    <li class="skill-item">React</li>
+                    <li class="skill-item">HTML5 & CSS3</li>
+                    <li class="skill-item">Git & GitHub</li>
+                    <li class="skill-item">DevTools</li>
                 </ul>
-            </article>
+            </section>
 
-            <article>
-                <h3>Практикум з веброзробки</h3>
-                <p><em>Лабораторні роботи (2026)</em></p>
-                <ul>
-                    <li>Створення семантичної та доступної розмітки вебдокументів.</li>
-                    <li>Аналіз мережевих заголовків, TLS-з'єднань та файлів cookies за допомогою інструментів DevTools.</li>
-                </ul>
-            </article>
-        </section>
+            <section class="card experience-section">
+                <h2>Досвід та навчальні проєкти</h2>
+                <article class="job-item">
+                    <h3>Розробка алгоритмічних та розрахункових модулів</h3>
+                    <p class="job-date"><em>2025 – 2026</em></p>
+                    <p>Створення алгоритмічних структур на мові C#, взаємодія з базами даних та аналіз трафіку вебсерверів.</p>
+                </article>
+                <article class="job-item">
+                    <h3>Практикум з веброзробки</h3>
+                    <p class="job-date"><em>2026</em></p>
+                    <p>Побудова семантичної розмітки, дослідження протоколів HTTPS/TLS і мережевих запитів.</p>
+                </article>
+            </section>
 
-        <section>
-            <h2>Освіта</h2>
-            <p><strong>Бакалаврат</strong> — Комп'ютерні науки / Програмна інженерія (2022 – 2026)</p>
-            <p>Вивчення об'єктно-орієнтованого програмування, баз даних, алгоритмів та мережевих технологій.</p>
-        </section>
-    </main>
+            <section class="card education-section">
+                <h2>Освіта</h2>
+                <p><strong>Бакалаврат</strong> — Комп'ютерні науки / Програмна інженерія</p>
+                <p>2022 – 2026 рр.</p>
+            </section>
+        </main>
 
-    <footer>
-        <hr>
-        <p>Профіль GitHub: <a href="https://github.com/kIVI04-c/web-technologies-lab2" target="_blank" rel="noopener noreferrer">github.com</a></p>
-        <p><small>&copy; 2026 Ілля Іванів. Всі права захищено.</small></p>
-    </footer>
+        <footer class="main-footer">
+            <p>&copy; 2026 Ілля Іванів. Резюме розроблено для Лабораторної роботи №3.</p>
+        </footer>
+    </div>
 </body>
 </html>
