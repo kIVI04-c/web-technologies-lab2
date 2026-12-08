@@ -31,6 +31,7 @@
                 <h1>Ілля Іванів</h1>
                 <p class="subtitle">Junior Software / Web Developer</p>
                 <span class="status-badge">Відкритий до пропозицій</span>
+                <button id="theme-toggle" class="theme-toggle" type="button">🌙 Нічна тема</button>
             </div>
             <div class="header-contacts">
                 <a href="mailto:illia.ivaniv.kb.2025@lpnu.ua" class="contact-link" data-type="email">illia.ivaniv.kb.2025@lpnu.ua</a>
@@ -79,11 +80,48 @@
                 <p><strong>Бакалаврат</strong> — Комп'ютерні науки / Програмна інженерія</p>
                 <p>2022 – 2026 рр.</p>
             </section>
+
+            <!-- Лаб. 4: відгуки попередніх роботодавців (JSONPlaceholder, варіант 8) -->
+            <section class="card reviews-section">
+                <h2>Відгуки попередніх роботодавців</h2>
+                <div id="reviews-list" class="reviews-list"></div>
+            </section>
         </main>
 
         <footer class="main-footer">
-            <p>&copy; 2026 Ілля Іванів. Резюме розроблено для Лабораторної роботи №3.</p>
+            <p>&copy; 2026 Ілля Іванів. Резюме розроблено для Лабораторної роботи №4.</p>
+            <!-- Лаб. 4: дані з localStorage -->
+            <div class="storage-block">
+                <h3>Інформація про систему та браузер (localStorage)</h3>
+                <ul id="storage-info" class="storage-info"></ul>
+            </div>
         </footer>
     </div>
+
+    <!-- Лаб. 4: модальне вікно з формою зворотного зв'язку -->
+    <div id="feedback-modal" class="modal">
+        <div class="modal-content">
+            <button id="modal-close" class="modal-close" type="button" aria-label="Закрити">&times;</button>
+            <h2>Зворотний зв'язок</h2>
+            <!-- Endpoint форми Formspree -->
+            <form action="https://formspree.io/f/myejzllq" method="POST" class="feedback-form">
+                <label>Ім'я
+                    <input type="text" name="name" required>
+                </label>
+                <label>Email
+                    <input type="email" name="email" required>
+                </label>
+                <label>Номер телефону
+                    <input type="tel" name="phone" required>
+                </label>
+                <label>Повідомлення
+                    <textarea name="message" rows="4" required></textarea>
+                </label>
+                <button type="submit" class="submit-btn">Надіслати</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
 </body>
 </html>

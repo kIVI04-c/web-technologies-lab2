@@ -1,16 +1,16 @@
 function Experience() {
   return (
-    <section className="bg-white rounded-2xl p-6 shadow-md border border-slate-100 md:col-span-2">
-      <h2 className="text-2xl font-bold text-slate-800 mb-6 pb-2 border-b border-slate-100">
+    <section className="bg-white dark:bg-slate-800 rounded-2xl p-6 shadow-md border border-slate-100 dark:border-slate-700 md:col-span-2">
+      <h2 className="text-2xl font-bold text-slate-800 dark:text-slate-100 mb-6 pb-2 border-b border-slate-100">
         💼 Досвід та навчальні проєкти
       </h2>
       <div className="space-y-6">
-        <article className="p-4 rounded-xl hover:bg-slate-50 transition-all border border-transparent hover:border-slate-200">
+        <article className="p-4 rounded-xl hover:bg-slate-50 dark:hover:bg-slate-700 transition-all border border-transparent hover:border-slate-200">
           <div className="flex justify-between items-start mb-2">
-            <h3 className="text-lg font-bold text-slate-900">Розробка алгоритмічних та розрахункових модулів</h3>
+            <h3 className="text-lg font-bold text-slate-900 dark:text-slate-100 dark:text-slate-100">Розробка алгоритмічних та розрахункових модулів</h3>
             <span className="text-xs font-semibold text-blue-600 bg-blue-50 px-2.5 py-1 rounded-md">2025 – 2026</span>
           </div>
-          <p className="text-slate-600 text-sm leading-relaxed mb-3">
+          <p className="text-slate-600 dark:text-slate-300 text-sm leading-relaxed mb-3">
             Створення структурного коду на мові C#, моделювання розрахунків та дослідження взаємодії систем.
           </p>
           <div className="flex gap-2">
@@ -19,12 +19,12 @@ function Experience() {
           </div>
         </article>
 
-        <article className="p-4 rounded-xl hover:bg-slate-50 transition-all border border-transparent hover:border-slate-200">
+        <article className="p-4 rounded-xl hover:bg-slate-50 dark:hover:bg-slate-700 transition-all border border-transparent hover:border-slate-200">
           <div className="flex justify-between items-start mb-2">
-            <h3 className="text-lg font-bold text-slate-900">Практикум з інтернет-безпеки та вебтехнологій</h3>
+            <h3 className="text-lg font-bold text-slate-900 dark:text-slate-100 dark:text-slate-100">Практикум з інтернет-безпеки та вебтехнологій</h3>
             <span className="text-xs font-semibold text-blue-600 bg-blue-50 px-2.5 py-1 rounded-md">2026</span>
           </div>
-          <p className="text-slate-600 text-sm leading-relaxed mb-3">
+          <p className="text-slate-600 dark:text-slate-300 text-sm leading-relaxed mb-3">
             Аналіз TLS-сертифікатів, заголовків безпеки та сесійних файлів cookies у браузерних інструментах DevTools.
           </p>
           <div className="flex gap-2">
